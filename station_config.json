@@ -1,0 +1,17 @@
+{
+  "folder": "abra_pampa",
+  "siga_id": 516,
+  "siga_internal_id": "A872923",
+  "name": "Abra Pampa - EEA Abra Pampa",
+  "short_name": "Abra Pampa",
+  "city": "Abra Pampa",
+  "province": "Jujuy",
+  "location_label": "Abra Pampa, Jujuy",
+  "description": "EEA Abra Pampa • Ruta Provincial 11 km 17 - Abra Pampa",
+  "latitude": -22.8,
+  "longitude": -65.83,
+  "elevation_m": 3463,
+  "model": "Nimbus THP (SIGA INTA)",
+  "has_wind": true,
+  "siga_url": "https://siga.inta.gob.ar/#/data"
+}
