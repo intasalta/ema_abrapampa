@@ -14,6 +14,7 @@ para una estación automática Nimbus THP y genera:
   - YYYY_MM.pdf e informes.json (informes PDF mensuales cerrados)
 """
 
+import re
 import json
 import math
 import time
@@ -34,7 +35,8 @@ from generar_pdf_noaa import (
 )
 
 BASE_DIR = Path(__file__).resolve().parent
-SIGA_ENDPOINT = "https://siga.inta.gob.ar/fbiwRvFJhJLjjwhN.php"
+SIGA_BASE_URL = "https://siga.inta.gob.ar/"
+_SIGA_ENDPOINT_CACHE = None
 
 COMPASS_DEG = {
     "N": 0.0, "NNE": 22.5, "NE": 45.0, "ENE": 67.5,
@@ -66,22 +68,51 @@ def load_config():
         return json.load(f)
 
 
+def discover_siga_endpoint(force=False):
+    """Descubre dinámicamente el endpoint .php vigente en js/main.js de SIGA."""
+    global _SIGA_ENDPOINT_CACHE
+    if _SIGA_ENDPOINT_CACHE and not force:
+        return _SIGA_ENDPOINT_CACHE
+    main_js_url = f"{SIGA_BASE_URL}js/main.js?t={int(time.time())}"
+    req = urllib.request.Request(
+        main_js_url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; INTA-SIGA-Sync/1.0)",
+            "Cache-Control": "no-cache",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        js_txt = resp.read().decode("utf-8", "replace")
+    m = re.search(r"""['"]([A-Za-z0-9_/\-]+\.php)['"]""", js_txt)
+    if not m:
+        raise RuntimeError("No se encontró endpoint .php en js/main.js de SIGA.")
+    _SIGA_ENDPOINT_CACHE = SIGA_BASE_URL + m.group(1).lstrip("/")
+    return _SIGA_ENDPOINT_CACHE
+
+
 def siga_get(param_type, param_value="", retries=3):
-    """Consulta el endpoint JSON de SIGA con reintentos."""
-    qs = urllib.parse.urlencode({"param_type": param_type, "param_value": param_value})
-    url = f"{SIGA_ENDPOINT}?{qs}".replace("+", "%20")
+    """Consulta el endpoint JSON de SIGA con descubrimiento automático y reintentos."""
+    global _SIGA_ENDPOINT_CACHE
+    pt_q = urllib.parse.quote(str(param_type), safe="")
+    pv_q = urllib.parse.quote(str(param_value), safe="/:-")
     headers = {
         "User-Agent": "Mozilla/5.0 (compatible; INTA-SIGA-Sync/1.0)",
         "Accept": "application/json, text/plain, */*",
-        "Referer": "https://siga.inta.gob.ar/",
+        "Referer": SIGA_BASE_URL,
     }
     for attempt in range(retries):
+        endpoint = discover_siga_endpoint(force=(attempt > 0 and _SIGA_ENDPOINT_CACHE is None))
+        url = f"{endpoint}?param_type={pt_q}&param_value={pv_q}"
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=30) as resp:
                 raw = resp.read().decode("utf-8")
                 return json.loads(raw)
         except urllib.error.HTTPError as e:
+            if e.code == 404 and attempt < retries - 1:
+                _SIGA_ENDPOINT_CACHE = None
+                time.sleep(0.5)
+                continue
             if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
                 time.sleep(2.0 * (attempt + 1))
                 continue
