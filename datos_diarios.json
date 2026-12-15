@@ -9638,14 +9638,14 @@
     "hora_max": "17:20",
     "temp_min": -0.5,
     "hora_min": "06:20",
-    "hum_media": 20.3,
+    "hum_media": 20.6,
     "hum_max": 64.0,
     "hum_min": 5.0,
     "temp_suelo_10": 22.3,
     "temp_suelo_10_max": 28.2,
     "temp_suelo_10_min": 16.0,
-    "rocio_medio": -11.6,
-    "tension_vapor": 3.6,
+    "rocio_medio": -11.4,
+    "tension_vapor": 3.65,
     "horas_frio": 6.0,
     "unidades_frio": null,
     "lluvia_mm": 0.0,
@@ -9656,7 +9656,7 @@
     "dir_dom": "WNW",
     "grados_calor": 5.2,
     "grados_frio": 2.6,
-    "registros": 137,
+    "registros": 138,
     "fuente": "10min"
   }
 ]
