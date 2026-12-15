@@ -9666,14 +9666,14 @@
     "hora_max": "00:00",
     "temp_min": 5.1,
     "hora_min": "07:00",
-    "hum_media": 49.3,
+    "hum_media": 49.0,
     "hum_max": 77.0,
     "hum_min": 33.0,
-    "temp_suelo_10": 20.0,
+    "temp_suelo_10": 19.9,
     "temp_suelo_10_max": 23.1,
-    "temp_suelo_10_min": 17.6,
-    "rocio_medio": -2.7,
-    "tension_vapor": 5.18,
+    "temp_suelo_10_min": 17.5,
+    "rocio_medio": -2.8,
+    "tension_vapor": 5.15,
     "horas_frio": 3.8,
     "unidades_frio": null,
     "lluvia_mm": 0.0,
@@ -9684,7 +9684,7 @@
     "dir_dom": "SSE",
     "grados_calor": 3.5,
     "grados_frio": 0.0,
-    "registros": 47,
+    "registros": 48,
     "fuente": "10min"
   }
 ]
