@@ -9689,19 +9689,19 @@
   },
   {
     "fecha": "2026-12-16",
-    "temp_media": 11.6,
+    "temp_media": 11.8,
     "temp_max": 26.3,
     "hora_max": "15:50",
     "temp_min": 0.9,
     "hora_min": "05:50",
-    "hum_media": 50.0,
+    "hum_media": 49.6,
     "hum_max": 88.0,
     "hum_min": 6.0,
     "temp_suelo_10": 20.4,
-    "temp_suelo_10_max": 27.9,
+    "temp_suelo_10_max": 28.0,
     "temp_suelo_10_min": 16.3,
-    "rocio_medio": -2.9,
-    "tension_vapor": 6.83,
+    "rocio_medio": -3.1,
+    "tension_vapor": 6.86,
     "horas_frio": 7.0,
     "unidades_frio": null,
     "lluvia_mm": 0.0,
@@ -9712,7 +9712,7 @@
     "dir_dom": "SE",
     "grados_calor": 5.3,
     "grados_frio": 0.8,
-    "registros": 98,
+    "registros": 99,
     "fuente": "10min"
   }
 ]
