@@ -9686,5 +9686,33 @@
     "grados_frio": 1.2,
     "registros": 143,
     "fuente": "10min"
+  },
+  {
+    "fecha": "2026-12-16",
+    "temp_media": 7.4,
+    "temp_max": 7.5,
+    "hora_max": "00:10",
+    "temp_min": 7.2,
+    "hora_min": "00:00",
+    "hum_media": 67.0,
+    "hum_max": 67.0,
+    "hum_min": 67.0,
+    "temp_suelo_10": 21.9,
+    "temp_suelo_10_max": 21.9,
+    "temp_suelo_10_min": 21.8,
+    "rocio_medio": 1.7,
+    "tension_vapor": 6.9,
+    "horas_frio": 0.0,
+    "unidades_frio": null,
+    "lluvia_mm": 0.0,
+    "prec_max30": 0.0,
+    "viento_med": 7.8,
+    "rafaga_max": 13.6,
+    "hora_rafaga": "00:10",
+    "dir_dom": "E",
+    "grados_calor": 0.2,
+    "grados_frio": 0.0,
+    "registros": 2,
+    "fuente": "10min"
   }
 ]
