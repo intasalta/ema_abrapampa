@@ -9700,19 +9700,19 @@
     "temp_suelo_10": 22.5,
     "temp_suelo_10_max": 29.1,
     "temp_suelo_10_min": 16.3,
-    "rocio_medio": -4.9,
+    "rocio_medio": -4.8,
     "tension_vapor": 6.63,
     "horas_frio": 7.0,
     "unidades_frio": null,
     "lluvia_mm": 0.0,
     "prec_max30": 0.0,
-    "viento_med": 4.5,
+    "viento_med": 4.6,
     "rafaga_max": 25.1,
     "hora_rafaga": "22:10",
     "dir_dom": "ESE",
-    "grados_calor": 5.5,
+    "grados_calor": 5.6,
     "grados_frio": 2.0,
-    "registros": 135,
+    "registros": 137,
     "fuente": "10min"
   }
 ]
