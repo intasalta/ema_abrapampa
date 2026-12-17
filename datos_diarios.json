@@ -9459,8 +9459,8 @@
     "hora_rafaga": "20:00",
     "dir_dom": "E",
     "grados_calor": 0.5,
-    "grados_frio": 1.9,
-    "registros": 65,
+    "grados_frio": 1.8,
+    "registros": 64,
     "fuente": "diario"
   },
   {
