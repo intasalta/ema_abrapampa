@@ -52,15 +52,15 @@
   "low_yearly_soil_10": 3.7,
   "hi_yearly_soil_10": 24.3,
   "horas_frio_hoy": 0.0,
-  "horas_frio_ayer": 6.8,
-  "horas_frio_ayer_fecha": "2026-12-16",
-  "unidades_frio_ayer": -3.7,
+  "horas_frio_ayer": 4.3,
+  "horas_frio_ayer_fecha": "2026-12-17",
+  "unidades_frio_ayer": -6.2,
   "horas_frio_month": 79.0,
   "horas_frio_year": 2883.1,
-  "unidades_frio_month": -31.6,
-  "unidades_frio_year": 84.9,
+  "unidades_frio_month": -37.8,
+  "unidades_frio_year": 78.7,
   "hi_wind_speed": 13.4,
   "hi_monthly_wind_speed": 71.3,
   "hi_yearly_wind_speed": 73.9,
-  "generated_at": "2026-12-18 06:46:09"
+  "generated_at": "2026-12-18 07:01:41"
 }
