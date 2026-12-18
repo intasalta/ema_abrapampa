@@ -9469,9 +9469,9 @@
     "temp_max": 29.8,
     "hora_max": "16:40",
     "temp_min": 3.2,
-    "hora_min": "07:10",
+    "hora_min": "07:20",
     "hum_media": 24.0,
-    "hum_max": 61.0,
+    "hum_max": 50.0,
     "hum_min": 2.0,
     "temp_suelo_10": 22.5,
     "temp_suelo_10_max": 29.7,
@@ -9486,9 +9486,9 @@
     "rafaga_max": 43.7,
     "hora_rafaga": "15:40",
     "dir_dom": "W",
-    "grados_calor": 1.2,
+    "grados_calor": 1.1,
     "grados_frio": 2.8,
-    "registros": 101,
+    "registros": 100,
     "fuente": "diario"
   },
   {
