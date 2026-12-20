@@ -9531,7 +9531,7 @@
     "hum_min": 5.0,
     "temp_suelo_10": 22.0,
     "temp_suelo_10_max": 27.6,
-    "temp_suelo_10_min": 16.8,
+    "temp_suelo_10_min": 17.0,
     "rocio_medio": -10.2,
     "tension_vapor": 2.89,
     "horas_frio": 4.6,
@@ -9544,7 +9544,7 @@
     "dir_dom": "W",
     "grados_calor": 0.4,
     "grados_frio": 2.4,
-    "registros": 86,
+    "registros": 85,
     "fuente": "diario"
   },
   {
@@ -9796,7 +9796,7 @@
     "dir_dom": "S",
     "grados_calor": 3.7,
     "grados_frio": 4.2,
-    "registros": 143,
+    "registros": 144,
     "fuente": "diario"
   },
   {
