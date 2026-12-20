@@ -9543,8 +9543,8 @@
     "hora_rafaga": "17:20",
     "dir_dom": "W",
     "grados_calor": 0.4,
-    "grados_frio": 2.0,
-    "registros": 64,
+    "grados_frio": 1.9,
+    "registros": 62,
     "fuente": "diario"
   },
   {
