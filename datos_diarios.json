@@ -9655,8 +9655,8 @@
     "hora_rafaga": "19:10",
     "dir_dom": "W",
     "grados_calor": 0.5,
-    "grados_frio": 0.5,
-    "registros": 34,
+    "grados_frio": 0.4,
+    "registros": 33,
     "fuente": "diario"
   },
   {
