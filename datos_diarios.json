@@ -9656,7 +9656,7 @@
     "dir_dom": "W",
     "grados_calor": 0.5,
     "grados_frio": 2.2,
-    "registros": 64,
+    "registros": 63,
     "fuente": "diario"
   },
   {
