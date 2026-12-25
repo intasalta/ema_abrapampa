@@ -19,12 +19,12 @@
   "wind_dir": "W",
   "rain_day": 0.0,
   "rain_max30": 0.0,
-  "rain_4d": 4.2,
+  "rain_4d": 0.0,
   "rain_month": 19.2,
   "rain_year": 157.2,
   "sunrise": "06:37",
   "sunset": "20:09",
-  "low_outside_temp": 13.1,
+  "low_outside_temp": 14.0,
   "low_outside_temp_time": "00:00",
   "hi_outside_temp": 14.2,
   "hi_outside_temp_time": "00:00",
@@ -62,5 +62,5 @@
   "hi_wind_speed": 13.6,
   "hi_monthly_wind_speed": 71.3,
   "hi_yearly_wind_speed": 73.9,
-  "generated_at": "2026-12-25 00:31:22"
+  "generated_at": "2026-12-25 00:46:16"
 }
