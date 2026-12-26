@@ -9711,8 +9711,8 @@
     "hora_rafaga": "22:10",
     "dir_dom": "E",
     "grados_calor": 0.5,
-    "grados_frio": 1.1,
-    "registros": 44,
+    "grados_frio": 1.0,
+    "registros": 43,
     "fuente": "diario"
   },
   {
