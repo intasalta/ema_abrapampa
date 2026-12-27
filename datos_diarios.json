@@ -9740,7 +9740,7 @@
     "dir_dom": "S",
     "grados_calor": 2.9,
     "grados_frio": 3.4,
-    "registros": 122,
+    "registros": 121,
     "fuente": "diario"
   },
   {
@@ -10014,13 +10014,13 @@
     "unidades_frio": null,
     "lluvia_mm": 1.0,
     "prec_max30": 0.5,
-    "viento_med": 2.4,
+    "viento_med": 2.3,
     "rafaga_max": 9.6,
     "hora_rafaga": "00:20",
     "dir_dom": "SSW",
     "grados_calor": 1.4,
     "grados_frio": 0.0,
-    "registros": 23,
+    "registros": 24,
     "fuente": "10min"
   }
 ]
