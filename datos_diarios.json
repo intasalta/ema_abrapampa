@@ -9721,9 +9721,9 @@
     "temp_max": 30.5,
     "hora_max": "17:40",
     "temp_min": 2.5,
-    "hora_min": "07:40",
+    "hora_min": "07:50",
     "hum_media": 32.0,
-    "hum_max": 67.0,
+    "hum_max": 65.0,
     "hum_min": 6.0,
     "temp_suelo_10": 23.8,
     "temp_suelo_10_max": 29.7,
@@ -9740,7 +9740,7 @@
     "dir_dom": "S",
     "grados_calor": 0.6,
     "grados_frio": 3.4,
-    "registros": 98,
+    "registros": 97,
     "fuente": "diario"
   },
   {
@@ -10018,9 +10018,9 @@
     "rafaga_max": 9.6,
     "hora_rafaga": "00:20",
     "dir_dom": "SSW",
-    "grados_calor": 2.8,
+    "grados_calor": 2.9,
     "grados_frio": 0.0,
-    "registros": 47,
+    "registros": 48,
     "fuente": "10min"
   }
 ]
