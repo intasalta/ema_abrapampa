@@ -9738,9 +9738,9 @@
     "rafaga_max": 37.0,
     "hora_rafaga": "19:00",
     "dir_dom": "S",
-    "grados_calor": 2.7,
+    "grados_calor": 2.6,
     "grados_frio": 3.4,
-    "registros": 119,
+    "registros": 118,
     "fuente": "diario"
   },
   {
@@ -10014,13 +10014,13 @@
     "unidades_frio": null,
     "lluvia_mm": 1.0,
     "prec_max30": 0.5,
-    "viento_med": 2.1,
+    "viento_med": 2.0,
     "rafaga_max": 9.6,
     "hora_rafaga": "00:20",
     "dir_dom": "SSW",
     "grados_calor": 1.6,
     "grados_frio": 0.0,
-    "registros": 26,
+    "registros": 27,
     "fuente": "10min"
   }
 ]
