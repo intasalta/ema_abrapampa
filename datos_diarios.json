@@ -9747,7 +9747,7 @@
     "fecha": "2026-12-18",
     "temp_media": 18.7,
     "temp_max": 31.0,
-    "hora_max": "17:20",
+    "hora_max": "17:50",
     "temp_min": 2.2,
     "hora_min": "23:20",
     "hum_media": 12.0,
@@ -9767,8 +9767,8 @@
     "hora_rafaga": "19:10",
     "dir_dom": "S",
     "grados_calor": 0.2,
-    "grados_frio": 1.4,
-    "registros": 40,
+    "grados_frio": 1.2,
+    "registros": 38,
     "fuente": "diario"
   },
   {
