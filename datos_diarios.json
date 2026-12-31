@@ -9831,7 +9831,7 @@
     "fecha": "2026-12-21",
     "temp_media": 19.8,
     "temp_max": 29.5,
-    "hora_max": "14:20",
+    "hora_max": "15:30",
     "temp_min": 9.1,
     "hora_min": "21:30",
     "hum_media": 48.0,
@@ -9851,8 +9851,8 @@
     "hora_rafaga": "18:50",
     "dir_dom": "NE",
     "grados_calor": 0.7,
-    "grados_frio": 2.4,
-    "registros": 58,
+    "grados_frio": 2.3,
+    "registros": 56,
     "fuente": "diario"
   },
   {
