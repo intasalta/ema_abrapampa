@@ -9867,7 +9867,7 @@
     "hum_min": 13.0,
     "temp_suelo_10": 23.8,
     "temp_suelo_10_max": 30.1,
-    "temp_suelo_10_min": 19.2,
+    "temp_suelo_10_min": 19.5,
     "rocio_medio": 3.4,
     "tension_vapor": 7.95,
     "horas_frio": 0.0,
@@ -9880,7 +9880,7 @@
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 3.1,
-    "registros": 83,
+    "registros": 82,
     "fuente": "diario"
   },
   {
@@ -10137,14 +10137,14 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 7.9,
-    "temp_max": 16.6,
-    "hora_max": "10:10",
+    "temp_media": 8.0,
+    "temp_max": 16.9,
+    "hora_max": "10:20",
     "temp_min": 4.9,
     "hora_min": "06:50",
-    "hum_media": 92.8,
+    "hum_media": 92.1,
     "hum_max": 100.0,
-    "hum_min": 51.0,
+    "hum_min": 50.0,
     "temp_suelo_10": 14.5,
     "temp_suelo_10_max": 17.6,
     "temp_suelo_10_min": 12.6,
@@ -10155,12 +10155,12 @@
     "lluvia_mm": 0.0,
     "prec_max30": 0.0,
     "viento_med": 2.3,
-    "rafaga_max": 13.8,
-    "hora_rafaga": "10:00",
+    "rafaga_max": 14.4,
+    "hora_rafaga": "10:20",
     "dir_dom": "ENE",
     "grados_calor": 4.5,
     "grados_frio": 0.0,
-    "registros": 62,
+    "registros": 63,
     "fuente": "10min"
   }
 ]
