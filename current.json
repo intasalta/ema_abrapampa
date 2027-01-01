@@ -19,7 +19,7 @@
   "wind_dir": "E",
   "rain_day": 0.0,
   "rain_max30": 0.0,
-  "rain_4d": 1.2,
+  "rain_4d": 0.0,
   "rain_month": 0.0,
   "rain_year": 0.0,
   "sunrise": "06:42",
@@ -62,5 +62,5 @@
   "hi_wind_speed": 11.4,
   "hi_monthly_wind_speed": 11.4,
   "hi_yearly_wind_speed": 11.4,
-  "generated_at": "2027-01-01 09:15:56"
+  "generated_at": "2027-01-01 09:31:42"
 }
