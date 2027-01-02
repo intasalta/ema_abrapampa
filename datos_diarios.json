@@ -10154,13 +10154,13 @@
     "unidades_frio": null,
     "lluvia_mm": 0.75,
     "prec_max30": 0.25,
-    "viento_med": 6.2,
+    "viento_med": 6.3,
     "rafaga_max": 33.2,
     "hora_rafaga": "18:20",
     "dir_dom": "NE",
-    "grados_calor": 5.3,
+    "grados_calor": 5.4,
     "grados_frio": 0.4,
-    "registros": 127,
+    "registros": 128,
     "fuente": "10min"
   }
 ]
